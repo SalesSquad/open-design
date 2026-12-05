@@ -47,7 +47,8 @@ export function renderTailwindV4Css(bindings: readonly Pick<DerivedDesignTokenBi
     '@import "tailwindcss";',
     '@import "./tokens.css";',
     '',
-    '@theme {',
+    // Resolve aliases at the utility element so nested themes can override source tokens.
+    '@theme inline {',
   ];
   for (const [tailwindName, odToken] of TAILWIND_V4_THEME_BINDINGS) {
     if (declared.has(odToken)) lines.push(`  ${tailwindName}: var(${odToken});`);
