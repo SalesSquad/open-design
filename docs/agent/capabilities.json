@@ -1,0 +1,27 @@
+{
+  "schema": "agents.capabilities/v1",
+  "capabilities": [
+    {
+      "id": "open-design.css-style-policy",
+      "summary": "Classify named and hardcoded CSS colors against the existing design style policy.",
+      "module": "scripts/style-policy.ts",
+      "operation": "Run the local policy classifier without changing, installing or publishing any app.",
+      "evidence": [
+        "scripts/style-policy.test.ts"
+      ],
+      "accepts": [],
+      "produces": []
+    },
+    {
+      "id": "open-design.craft-reference-lint",
+      "summary": "Validate design-craft SKILL reference paths with the original scoped linter.",
+      "module": "scripts/lint-craft-references.ts",
+      "operation": "Use the original lint entry point against local checkout files only.",
+      "evidence": [
+        "scripts/lint-craft-references.test.ts"
+      ],
+      "accepts": [],
+      "produces": []
+    }
+  ]
+}
