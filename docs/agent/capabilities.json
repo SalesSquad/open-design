@@ -5,7 +5,7 @@
       "id": "open-design.css-style-policy",
       "summary": "Classify named and hardcoded CSS colors against the existing design style policy.",
       "module": "scripts/style-policy.ts",
-      "operation": "Run the local policy classifier without changing, installing or publishing any app.",
+      "operation": "Run the local policy classifier without changing, installing or publishing any app. Command: node --experimental-strip-types --test scripts/style-policy.test.ts.",
       "evidence": [
         "scripts/style-policy.test.ts"
       ],
@@ -16,7 +16,7 @@
       "id": "open-design.craft-reference-lint",
       "summary": "Validate design-craft SKILL reference paths with the original scoped linter.",
       "module": "scripts/lint-craft-references.ts",
-      "operation": "Use the original lint entry point against local checkout files only.",
+      "operation": "Use the original lint entry point against local checkout files only. Command: node --experimental-strip-types --test scripts/lint-craft-references.test.ts.",
       "evidence": [
         "scripts/lint-craft-references.test.ts"
       ],
